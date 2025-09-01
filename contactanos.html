@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Master Electronics - Contáctanos</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <!-- Capa oscura semitransparente sobre la imagen de fondo (sin afectar contenido) -->
+    <div class="overlay"></div>
+
+    <header>
+        <h1>Master Electronics</h1>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="../pages/productos.html">Productos</a></li>
+                <li><a href="../pages/contactanos.html">Contáctanos</a></li>
+                <li><a href="#" id="cart">Carrito (<span id="cart-count">0</span>)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact-form">
+            <h2>Contáctanos</h2>
+            <form>
+                <!-- Grupo Nombre -->
+                <div class="form-group">
+                    <label for="name">Nombre completo</label>
+                    <input type="text" id="name" name="name" required placeholder="Ej: Juan Pérez">
+                </div>
+
+                <!-- Grupo Email -->
+                <div class="form-group">
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" name="email" required placeholder="ejemplo@email.com">
+                </div>
+
+                <!-- Grupo Teléfono (Opcional) -->
+                <div class="form-group">
+                    <label for="phone">Teléfono <small>(Opcional)</small></label>
+                    <input type="tel" id="phone" name="phone" placeholder="+52 55 1234 5678">
+                </div>
+
+                <!-- Grupo Asunto -->
+                <div class="form-group">
+                    <label for="subject">Asunto</label>
+                    <select id="subject" name="subject" required>
+                        <option value="" disabled selected>Selecciona una opción</option>
+                        <option value="ventas">Consulta de ventas</option>
+                        <option value="soporte">Soporte técnico</option>
+                        <option value="garantia">Garantía</option>
+                    </select>
+                </div>
+
+                <!-- Grupo Mensaje -->
+                <div class="form-group">
+                    <label for="message">Mensaje</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="Escribe tu mensaje aquí..."></textarea>
+                </div>
+
+                <!-- Grupo Botón de Envío -->
+                <div class="form-group">
+                    <button type="submit">Enviar Mensaje</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Master Electronics. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>
